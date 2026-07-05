@@ -1,0 +1,28 @@
+---
+import Footer from "../components/layout/footer.astro";
+import Layout from "../components/layout/layout.astro";
+import Prose from "../components/prose.astro";
+
+const title = "About Hearth & Clay";
+const body = `<p class="font_8">Hearth &amp; Clay is a small pottery studio making stoneware for everyday use. Every mug, bowl, plate, and vase is thrown on the wheel, trimmed, and glazed by hand in small batches — so slight variations in form and glaze aren't flaws, they're the fingerprint of a handmade object.</p>
+<p class="font_8">We work with high-fired stoneware and lead-free, food-safe glazes. Our pieces are made to be lived with:</p>
+<ul class="font_8">
+  <li><p class="font_8">Microwave and dishwasher safe, unless noted otherwise</p></li>
+  <li><p class="font_8">Lead-free, food-safe glazes throughout</p></li>
+  <li><p class="font_8">High-fired stoneware built for daily use</p></li>
+  <li><p class="font_8">Reactive glazes, so no two pieces are identical</p></li>
+  <li><p class="font_8">Thrown, trimmed, and finished by hand in the studio</p></li>
+</ul>
+<p class="font_8">Because each piece is made by hand in limited runs, glaze colors and exact dimensions may vary slightly from the photographs. If a piece is out of stock, it usually means the next batch is still on the wheel — check back soon.</p>
+<p class="font_8">Questions about a specific piece, a custom order, or wholesale? We'd love to hear from you.</p>`;
+---
+
+<Layout>
+  <div class="w-full">
+    <div class="mx-8 max-w-2xl py-20 sm:mx-auto">
+      <h1 class="mb-8 text-5xl font-bold">{title}</h1>
+      <Prose class="mb-8" html={body} />
+    </div>
+  </div>
+  <Footer />
+</Layout>
