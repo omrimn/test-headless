@@ -1,2 +1,13 @@
 .wix/
 node_modules/
+
+# Wix CLI fix tarball extracts (local tooling provided for testing the proxy
+# fix — not part of the storefront deliverable)
+.wixcli-fix/
+.wixnew-fix/
+bootstrap.mjs
+
+# logs / OS
+wix-error.log
+*.log
+.DS_Store
